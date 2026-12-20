@@ -28,7 +28,17 @@ Open http://localhost:4173 in a browser.
 
 The deployment target is the Vercel project `chirag-lamba`, in the `chirag-personal-project` team. Its output directory is `public` and its framework preset is Other.
 
-The requested GitHub setup is a private repository named `chirag-lamba-portfolio`, with `main` as the production branch. Connecting that repository to the existing Vercel project will enable automatic deployments for future commits.
+Source: the private [chirag3456/chirag-lamba-portfolio](https://github.com/chirag3456/chirag-lamba-portfolio) repository, connected to the existing Vercel project.
+
+Pushes to `main` automatically trigger production deployments. Pull requests and other branches receive preview deployments through Vercel's GitHub integration.
+
+To update the website, edit the files in `public/`, commit the changes and push:
+
+```powershell
+git add public
+git commit -m "Update portfolio"
+git push origin main
+```
 
 The primary domain is `chiraglamba.com`. `www.chiraglamba.com` redirects to it. The fallback Vercel address is https://chirag-lamba.vercel.app.
 
